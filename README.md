@@ -4,21 +4,27 @@ HOW TO BUILD AND RUN
 --------------------
 
 #STEP 1: Install Expo CLI
+-------------
 npm install
 
 #STEP 2: Install EAS CLI
+-------------
 npm install -g eas-cli
 
 #STEP 3: Login to EAS CLI
+-------------
 eas login
 
 #STEP 4: Configure EAS CLI
+-------------
 set EAS_NO_VCS=1
 
 #STEP 5: Configure EAS CLI
+-------------
 eas build:configure
 
 #STEP 6: Build for Android
+-------------
 eas build --platform android --profile preview
 
 
